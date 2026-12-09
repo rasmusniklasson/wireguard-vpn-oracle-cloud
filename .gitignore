@@ -1,0 +1,12 @@
+# Lokala konfigurationer och nycklar
+*.conf
+*.key
+*.pub
+*.pem
+*.ppk
+*.p12
+*.zip
+.env
+.env.*
+id_rsa
+id_ed25519

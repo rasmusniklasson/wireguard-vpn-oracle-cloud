@@ -1,0 +1,8 @@
+[Interface]
+Address = 10.66.66.1/24
+ListenPort = 51820
+PostUp = wg set %i private-key /etc/wireguard/server.key
+
+[Peer]
+PublicKey = <WINDOWS_PUBLIC_KEY>
+AllowedIPs = 10.66.66.2/32
